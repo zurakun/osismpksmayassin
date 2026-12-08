@@ -7,3 +7,7 @@ next-env.d.ts
 tsconfig.tsbuildinfo
 .firebase/
 *.log
+.open-next/
+.wrangler/
+.dev.vars
+.dev.vars.*
